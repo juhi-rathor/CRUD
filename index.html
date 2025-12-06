@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple CRUD(Users Data) Using Fetch API</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h3 class="main-heading">Students Data</h3>
+    <table class="table-structure">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Username</th>
+                <th>Email</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="entries">
+            <tr>
+                <td><input type="text" id="id" hidden/></td>
+                <td><input type="text" id="name"/></td>
+                <td><input type="text" id="username"/></td>
+                <td><input type="email" id="email"/></td>
+                <td>
+                    <button type="button" id="create" onclick="document.getElementById('create').innerHTML === 'Create' ? addData() : updateData()">Create</button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+    <script src="script.js"></script>
+</body>
+</html>
